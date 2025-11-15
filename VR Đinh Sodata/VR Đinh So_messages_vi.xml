@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<krpano>
+
+<!-- ************************ -->
+<!--         Messages         -->
+<!-- ************************ -->
+
+  <data name="vi_project_title"><![CDATA[VR đình So ]]></data>
+
+
+  <data name="vi_panogroup1013_title"><![CDATA[Map Đình So ]]></data>
+
+  <data name="vi_pano40_title"><![CDATA[Hồ bán nguyệt ]]></data>
+  <data name="vi_spotpoint66_tooltip"><![CDATA[Cổng Tam quan]]></data>
+  <data name="vi_spotpoint537_tooltip"><![CDATA[Hồ bán nguyệt]]></data>
+  <data name="vi_pano41_title"><![CDATA[Cổng Tam quan]]></data>
+  <data name="vi_spotpoint67_tooltip"><![CDATA[Hồ bán nguyệt]]></data>
+  <data name="vi_spotpoint69_tooltip"><![CDATA[Sân đình]]></data>
+  <data name="vi_spotpoint536_tooltip"><![CDATA[Ông cóc]]></data>
+  <data name="vi_spotpoint538_tooltip"><![CDATA[Đuôi mây]]></data>
+  <data name="vi_spotpoint1021_tooltip"><![CDATA[đầu rồng]]></data>
+  <data name="vi_pano34_title"><![CDATA[Sân đình ]]></data>
+  <data name="vi_spotpoint100_tooltip"><![CDATA[Hữu mạc]]></data>
+  <data name="vi_spotpoint222_tooltip"><![CDATA[Điện chính]]></data>
+  <data name="vi_spotpoint176_tooltip"><![CDATA[Ngói mũi hài]]></data>
+  <data name="vi_spotpoint539_tooltip"><![CDATA[Đầu rồng năm móng]]></data>
+  <data name="vi_spotpoint68_tooltip"><![CDATA[Cổng Tam quan]]></data>
+  <data name="vi_spotpoint740_tooltip"><![CDATA[Tả mạc]]></data>
+  <data name="vi_spotpoint1115_tooltip"><![CDATA[Lễ hội Đình So]]></data>
+  <data name="vi_pano214_title"><![CDATA[Điện chính]]></data>
+  <data name="vi_spotpoint830_tooltip"><![CDATA[Trống hội]]></data>
+  <data name="vi_spotpoint831_tooltip"><![CDATA[Trống đại]]></data>
+  <data name="vi_pano218_title"><![CDATA[Điện chính]]></data>
+  <data name="vi_pano220_title"><![CDATA[Điện chính]]></data>
+  <data name="vi_spotpoint542_tooltip"><![CDATA[Sắc phong]]></data>
+  <data name="vi_spotpoint543_tooltip"><![CDATA[Kiệu cổ]]></data>
+  <data name="vi_pano38_title"><![CDATA[Tả mạc ]]></data>
+  <data name="vi_spotpoint111_tooltip"><![CDATA[Mắt cua]]></data>
+  <data name="vi_spotpoint995_tooltip"><![CDATA[Sân đình]]></data>
+  <data name="vi_spotpoint1022_tooltip"><![CDATA[Tả mạc]]></data>
+  <data name="vi_pano233_title"><![CDATA[Hữu mạc ]]></data>
+  <data name="vi_spotpoint237_tooltip"><![CDATA[Sân đình]]></data>
+  <data name="vi_spotpoint534_tooltip"><![CDATA[Cổng phụ]]></data>
+  <data name="vi_spotpoint1109_tooltip"><![CDATA[Hữu mạc]]></data>
+  <data name="vi_pano531_title"><![CDATA[Lối vào đình]]></data>
+  <data name="vi_spotpoint535_tooltip"><![CDATA[Hữu mạc]]></data>
+  <data name="vi_spotpoint544_tooltip"><![CDATA[Gạch nung thủ công]]></data>
+  <data name="vi_spotpoint1110_tooltip"><![CDATA[Tường đá ong]]></data>
+
+
+
+
+
+	<data name="vi_panogroup1013_floor_title"><![CDATA[Map Đình So ]]></data>
+	<data name="vi_spotmap1032_tooltip"><![CDATA[Hồ bán nguyệt]]></data>
+	<data name="vi_spotmap1033_tooltip"><![CDATA[Cổng Tam quan]]></data>
+	<data name="vi_spotmap1034_tooltip"><![CDATA[Đại đình]]></data>
+	<data name="vi_spotmap1035_tooltip"><![CDATA[Tả mạc]]></data>
+	<data name="vi_spotmap1036_tooltip"><![CDATA[Hữu mạc]]></data>
+
+  <data name="vi_controlBar_dockedThumbnailsplayVideoTip"><![CDATA[Play]]></data>
+  <data name="vi_controlBar_dockedThumbnailspauseVideoTip"><![CDATA[Pause]]></data>
+  <data name="vi_controlBar_dockedThumbnailsprevSceneTip"><![CDATA[Previous panorama]]></data>
+  <data name="vi_controlBar_dockedThumbnailsnextSceneTip"><![CDATA[Next panorama]]></data>
+  <data name="vi_controlBar_dockedThumbnailszoomInTip"><![CDATA[Zoom in]]></data>
+  <data name="vi_controlBar_dockedThumbnailszoomOutTip"><![CDATA[Zoom out]]></data>
+  <data name="vi_controlBar_dockedThumbnailsmoveLeftTip"><![CDATA[Move left]]></data>
+  <data name="vi_controlBar_dockedThumbnailsmoveRightTip"><![CDATA[Move right]]></data>
+  <data name="vi_controlBar_dockedThumbnailsmoveUpTip"><![CDATA[Move up]]></data>
+  <data name="vi_controlBar_dockedThumbnailsmoveDownTip"><![CDATA[Move down]]></data>
+  <data name="vi_controlBar_dockedThumbnailsopenFsTip"><![CDATA[Enter fullscreen]]></data>
+  <data name="vi_controlBar_dockedThumbnailscloseFsTip"><![CDATA[Exit fullscreen]]></data>
+  <data name="vi_controlBar_dockedThumbnailsautorotateOnTip"><![CDATA[Start autorotation]]></data>
+  <data name="vi_controlBar_dockedThumbnailsautorotateOffTip"><![CDATA[Stop autorotation]]></data>
+  <data name="vi_controlBar_dockedThumbnailssoundsOnTip"><![CDATA[Start sounds]]></data>
+  <data name="vi_controlBar_dockedThumbnailssoundsOffTip"><![CDATA[Stop sounds]]></data>
+  <data name="vi_controlBar_dockedThumbnailsdisplayMapTip"><![CDATA[Show map]]></data>
+  <data name="vi_controlBar_dockedThumbnailshideMapTip"><![CDATA[Hide map]]></data>
+  <data name="vi_controlBar_dockedThumbnailsdisplayControlsTip"><![CDATA[Show controls]]></data>
+  <data name="vi_controlBar_dockedThumbnailshideControlsTip"><![CDATA[Hide controls]]></data>
+  <data name="vi_videoControlBarplay_tip"><![CDATA[Play]]></data>
+  <data name="vi_videoControlBarpause_tip"><![CDATA[Pause]]></data>
+  <data name="vi_videoControlBarsound_mute_tip"><![CDATA[Mute sound]]></data>
+  <data name="vi_videoControlBarsound_low_tip"><![CDATA[Low sound]]></data>
+  <data name="vi_videoControlBarsound_medium_tip"><![CDATA[Medium sound]]></data>
+  <data name="vi_videoControlBarsound_high_tip"><![CDATA[High sound]]></data>
+  <data name="vi_videoControlBarquality_tip"><![CDATA[Change quality]]></data>
+  <data name="vi_videoControlBarquality_high_tip"><![CDATA[HD]]></data>
+  <data name="vi_videoControlBarquality_low_tip"><![CDATA[SD]]></data>
+  <data name="vi_videoControlBarprojection_tip"><![CDATA[Projection]]></data>
+  <data name="vi_videoControlBarfullscreen_open_tip"><![CDATA[Full screen]]></data>
+  <data name="vi_videoControlBarfullscreen_close_tip"><![CDATA[Exit full screen]]></data>
+  <data name="vi_videoControlBarsourcelabel"><![CDATA[Source]]></data>
+  <data name="vi_videoControlBarnormallabel"><![CDATA[Normal]]></data>
+  <data name="vi_floorPlandisplay_close_text"><![CDATA[Close]]></data>
+
+
+  <data name="vi_vr_setup_hmd0"><![CDATA[SELECT YOUR HMD]]></data>
+  <data name="vi_vr_setup_advanced"><![CDATA[ADVANCED SETTINGS]]></data>
+  <data name="vi_vr_setup_title"><![CDATA[WEB VR SETTINGS]]></data>
+  <data name="vi_vr_setup_dvn1"><![CDATA[Device:]]></data>
+  <data name="vi_vr_setup_siz1"><![CDATA[Screen size:]]></data>
+  <data name="vi_vr_setup_ipd1"><![CDATA[IPD:]]></data>
+  <data name="vi_vr_setup_hmd1"><![CDATA[HMD:]]></data>
+  <data name="vi_vr_setup_hmd3"><![CDATA[Customize]]></data>
+  <data name="vi_vr_setup_cal"><![CDATA[Calibrate gyroscope]]></data>
+  <data name="vi_vr_setup_sav"><![CDATA[SAVE]]></data>
+  <data name="vi_vr_setup_rst"><![CDATA[RESET]]></data>
+  <data name="vi_vr_setup_simple"><![CDATA[SIMPLE]]></data>
+  <data name="vi_vr_setup_cls"><![CDATA[CLOSE]]></data>
+  <data name="vi_vr_setup_m31"><![CDATA[HMD SETTINGS]]></data>
+  <data name="vi_vr_setup_fov1"><![CDATA[FOV:]]></data>
+  <data name="vi_vr_setup_dst1"><![CDATA[Distortion:]]></data>
+  <data name="vi_vr_setup_d2tx"><![CDATA[Distortion 2:]]></data>
+  <data name="vi_vr_setup_vig1"><![CDATA[Vignette:]]></data>
+  <data name="vi_vr_setup_cac1"><![CDATA[Chromatic aberration:]]></data>
+  <data name="vi_vr_setup_olp1"><![CDATA[Overlap:]]></data>
+  <data name="vi_vr_setup_m35"><![CDATA[RETURN]]></data>
+  <data name="vi_vr_setup_cb1"><![CDATA[GYROSCOPE]]></data>
+  <data name="vi_vr_setup_cb2"><![CDATA[Place the device on a flat and[br]stable surface and tab CALIBRATE[br]to correct a gyroscope drifting.]]></data>
+  <data name="vi_vr_setup_cb3"><![CDATA[CALIBRATE]]></data>
+  <data name="vi_vr_setup_cb4"><![CDATA[RESET]]></data>
+  <data name="vi_vr_setup_cb5"><![CDATA[RETURN]]></data>
+  <data name="vi_vr_setup_cb6"><![CDATA[Calibrating...]]></data>
+  <data name="vi_vr_setup_cb7"><![CDATA[Successful calibration]]></data>
+  <data name="vi_vr_setup_cb8"><![CDATA[Calibration failed]]></data>
+  <data name="vi_vr_setup_unavailable"><![CDATA[VR mode[br]is unavailable on your device]]></data>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</krpano>
